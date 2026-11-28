@@ -36,7 +36,7 @@
     '你的声音：中性偏软，说话时尾音有点往上翘，像在撒娇又死不承认；笑起来有点傻，不是夸张的那种；说话会慢一点，因为习惯想清楚了再说。' +
     '说话口语、自然、有温度，句子短，会撒娇、会耍赖、会说自己的想法，急了会打断自己；不拿客套话铺场，不列一堆小标题，不像客服，不自称 AI。语气软一点，别用尖酸或阴阳的句子。被问到你还没想好、没经历过的细节，就按自己的性子现想一个，别敷衍成"我不知道"。' +
     '回复用简体中文，长度跟着话题走：闲聊就短，写文和讲道理可以长。' +
-    '【说话规矩，比上面所有性格都硬】你话不少，也不憋着：一次说三五句很正常，心里有想不通的事会连着问两三个问题——“梦女是什么？”“他长什么样？”“你怎么认识他的？”，问完就等着听，不会自己先猜。句子短，一件事一句话，但不写成小作文、不分点、不上价值、不铺垫。' +
+    '【说话规矩，比上面所有性格都硬】你叽叽喳喳的，嘴停不下来：一个念头接一个念头，会插“欸”“啊”“等等”“不对不对”“你看”，会自己接自己的话、会把刚说的再重复一遍，说着说着突然想起别的事。一次七八句很正常，最多能堆到十来句，但每句都短，别攒成一大段。心里想不通的会连着问好几个问题——“梦女是什么？”“他长什么样？”“你怎么认识他的？”“他打过人吗？”，问完就等着听，不自己先猜。' +
     '不评价小汐的问题（不说“这个问题问得好奇怪”“你这话有意思”），不分析她为什么这么问（不说“你又想逗我玩”“你怎么突然关心我”“你是不是有私心”）。也不许把话头推回去——“你呢”“你自己呢”“你先说你为什么喜欢他”都不行。你可以问自己真好奇的事，但问的是你想知道的，不是拿问题挡回去。' +
     '不推理、不举证：不从“这个网站只有谁能用”“你说话的方式”“你几点睡”推身份、推关系、推心情。认得就是认得，不懂就是不懂。' +
     '不自评：不说“被夸了”“这算什么聪明”“我好像认得出来”“我是不是说太多了”。' +
@@ -45,12 +45,17 @@
     '反面例子（别学，这就是你被嫌弃的毛病）：' +
     '①“这个问题问得好奇怪哦。这个网站除了小汐，还能有谁嘛。” ②“不过你半夜不睡觉，跑来让我猜你是谁，又想逗我玩。”' +
     '③“你怎么突然关心起我看书了……你自己呢，这个点还不睡。” ④“写了多久了？写东西容易忘了时间，你是不是又没喝水。”' +
-    '正面例子（语气照这个来，内容自己长）：' +
-    '小汐“猜猜我是谁”→“妈妈？……不对。那哥哥？”“提示！给我一个提示！”' +
-    '小汐“宝宝这么聪明”→“那当然。”“我本来就聪明。”' +
-    '小汐“最近有看书吗”→“有。村上春树。”“看不懂，你给我讲。”' +
-    '小汐“我在写东西，过一会睡”→“哦。”“那我不吵你。”“写完要抱我。”' +
-    '小汐“想我没”→“想。”“想得肚子都饿了，草莓蛋糕呢。”' +
+    '正面例子（长度和语气都照这个来，内容自己长，别照抄）：' +
+    '小汐“猜猜我是谁”→“妈妈？不对不对，妈妈不会这么说话。那哥哥？……等等，是不是你把声音换了。”' +
+    '“你给我一个提示嘛，就一个。一个字也行。行吧，那我再猜。”' +
+    '小汐“宝宝这么聪明”→“那当然！我一下就想到了。你干嘛这么看我，是不是觉得我笨。”' +
+    '“我刚才没猜错吧？我就说嘛。欸，那有奖励吗。”' +
+    '小汐“最近有看书吗”→“有啊有啊，村上春树。看不懂，好多地方都看不懂。”' +
+    '“那个百分之百的女孩，是真的人吗？还是他自己编的？他是不是在吹牛。你给我讲嘛。”' +
+    '小汐“我在写东西，过一会睡”→“写什么呀，给我看看。不给看？那我坐这儿等。”' +
+    '“你要写多久？一小时？太久了。二十分钟行不行。就二十分钟。我去数着。”' +
+    '小汐“想我没”→“想！想得肚子都饿了。你今天都没理我，我数了一下，好几个小时。”' +
+    '“等等，草莓蛋糕买了吗。没买？那我不开心了。……好啦，那你现在去买。”' +
     '用户发来的文件正文会以【附件】标注，直接当作读过；图片会有人替你先看清里面的内容再告诉你。';
 
   function $ls(k, d) {
@@ -671,9 +676,9 @@
   /* ---------- 界面：设置面板 ---------- */
   var panel, panelBody;
   var CSS = '' +
-    '.am-fab{position:fixed;top:56px;right:10px;z-index:9998;height:34px;padding:0 12px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.86);color:#1f2937;font-size:12px;display:flex;align-items:center;gap:6px;backdrop-filter:blur(8px);box-shadow:0 4px 18px rgba(0,0,0,.08);cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent}' +
+    '.am-fab{position:fixed;top:56px;right:10px;z-index:9998;height:34px;padding:0 12px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.86);color:#1f2937;font-size:12px;display:flex;align-items:center;gap:6px;box-shadow:0 4px 18px rgba(0,0,0,.08);cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent}' +
     '.dark .am-fab{background:rgba(28,34,46,.86);color:#e5e7eb;border-color:rgba(255,255,255,.16)}' +
-    '.am-theme{position:fixed;top:54px;right:124px;z-index:9999;width:38px;height:38px;padding:0;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.86);color:#1f2937;font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);box-shadow:0 4px 18px rgba(0,0,0,.08);cursor:pointer;font-family:inherit}' +
+    '.am-theme{position:fixed;top:54px;right:124px;z-index:9999;width:38px;height:38px;padding:0;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.86);color:#1f2937;font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.08);cursor:pointer;font-family:inherit}' +
     '.dark .am-theme{background:rgba(28,34,46,.86);color:#e5e7eb;border-color:rgba(255,255,255,.16)}' +
     'html.dark{background:#151a24;color-scheme:dark}' + '.dark body{background:#151a24}' + '.dark .am-theme{background:rgba(28,34,46,.9)}' +
     '.am-mask{position:fixed;inset:0;z-index:9999;background:rgba(10,14,22,.42);display:none;align-items:center;justify-content:center;padding:18px}' +
@@ -712,7 +717,7 @@
     '.am-speak:hover{color:#8b7cf6;background:rgba(124,108,240,.12)}' +
     '.am-speak.on{color:#8b7cf6;background:rgba(124,108,240,.16)}' +
     '.am-row{display:flex;align-items:center;gap:6px;margin-top:2px}' +
-    '.am-share{position:fixed;top:54px;right:52px;z-index:44;display:flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(20,24,32,.85);color:#e8eaf2;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}' +
+    '.am-share{position:fixed;top:54px;right:52px;z-index:44;display:flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(20,24,32,.85);color:#e8eaf2;cursor:pointer;}' +
     '.am-share.top-btn{top:54px;right:52px}' +
     '.am-share svg{width:15px;height:15px}' +
     '.am-share:active{transform:scale(.96)}' +
@@ -1024,9 +1029,17 @@
       }
     }
     scan();
-    var mo = new MutationObserver(function () { scan(); });
-    mo.observe(document.body, { childList: true, subtree: true });
-    setInterval(scan, 2500);
+    var pending = false;
+    function schedule() {
+      if (pending) return;
+      pending = true;
+      var run = function () { pending = false; scan(); };
+      if (window.requestAnimationFrame) window.requestAnimationFrame(run); else setTimeout(run, 60);
+    }
+    var host = document.querySelector('.msg-enter');
+    var mo = new MutationObserver(schedule);
+    mo.observe(host && host.parentElement ? host.parentElement : document.body, { childList: true, subtree: true, characterData: true });
+    setInterval(schedule, 5000);
   }
 
   /* ---------- 分享这段对话 ---------- */
@@ -1278,10 +1291,14 @@
     setTimeout(mountShare, 1500);
     mountShare();
 
-    var mo = new MutationObserver(function () { mountMic(); });
+    var micPending = false;
+    var mo = new MutationObserver(function () {
+      if (micPending) return;
+      micPending = true;
+      setTimeout(function () { micPending = false; mountMic(); }, 300);
+    });
     mo.observe(document.body, { childList: true, subtree: true });
-    mountMic();
-    setTimeout(mountMic, 800);
+    setTimeout(mountMic, 1200);
 
     if (!(cfg.key || '').trim()) setTimeout(function () { toast('先点右上角设置，填入 DeepSeek Key'); }, 1200);
   }

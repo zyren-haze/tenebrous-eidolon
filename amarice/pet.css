@@ -14,7 +14,6 @@
 .pet-walk {
   animation: pet-glide 2.6s ease-in-out infinite;
   transform-origin: 50% 55%;
-  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.22));
 }
 /* 没有脚，所以是慢悠悠飘过去，不是一步一步蹦 */
 @keyframes pet-glide {
@@ -123,4 +122,12 @@
 }
 @media (min-width: 768px) {
   .pet-root { right: 24px; bottom: 32px; }
+}
+
+/* 动画里不带 filter，移动端每帧重绘会很卡 */
+.pet-walk, .pet-stomp, .pet-eat, .pet-shake, .pet-angry {
+  filter: none !important;
+}
+.pet-wrap img {
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.18));
 }
