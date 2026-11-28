@@ -879,10 +879,11 @@
     if (document.querySelector('.am-say')) return;
     var bar = h('<div class="am-say"><button class="play" type="button">读这句</button><button class="close" type="button" aria-label="关闭">×</button></div>');
     document.body.appendChild(bar);
-    var curText = '', timer = null, startAt = 0, moved = false, downEl = null;
+    var curText = '', timer = null, startAt = 0, moved = false, downEl = null, shownAt = 0;
     function hide() { bar.classList.remove('on'); curText = ''; }
     function show(text, rect) {
       curText = text;
+      shownAt = Date.now();
       bar.classList.add('on');
       var w = 132, hgt = 34;
       var left = Math.min(window.innerWidth - w - 8, Math.max(8, rect.right - w));
@@ -900,6 +901,9 @@
       if (text.length < 2) return null;
       return { text: text.slice(0, 1200), box: box, prose: !!prose };
     }
+    document.addEventListener('contextmenu', function (e) {
+      if (e.target.closest && e.target.closest('.prose-chat')) e.preventDefault();
+    });
     document.addEventListener('pointerdown', function (e) {
       if (bar.contains(e.target)) return;
       if (e.target.closest('button,a,input,textarea,select')) { hide(); return; }
@@ -928,7 +932,11 @@
     });
     document.addEventListener('pointercancel', function () { clearTimeout(timer); downEl = null; });
     window.addEventListener('scroll', function () { if (bar.classList.contains('on')) hide(); }, true);
-    bar.querySelector('.play').addEventListener('click', function () {
+    bar.querySelector('.play').addEventListener('click', function (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      // 刚弹出来的 400ms 内忽略点击：手指还压在原地，这一下不算“我要读”
+      if (Date.now() - shownAt < 400) return;
       if (!curText) return;
       if (window.__amariceSpeak) window.__amariceSpeak(curText);
       else toast('语音没准备好');

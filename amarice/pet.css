@@ -2,7 +2,14 @@
 
 .pet-wrap {
   will-change: transform;
+  pointer-events: auto !important;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  cursor: grab;
 }
+.pet-wrap:active { cursor: grabbing; }
 
 .pet-walk {
   animation: pet-glide 2.6s ease-in-out infinite;
@@ -105,12 +112,14 @@
   position: fixed;
   right: 12px;
   bottom: calc(190px + env(safe-area-inset-bottom));
-  z-index: 20;
+  z-index: 45;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
   pointer-events: none;
   user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 @media (min-width: 768px) {
   .pet-root { right: 24px; bottom: 32px; }
