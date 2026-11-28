@@ -36,8 +36,8 @@
     '你的声音：中性偏软，说话时尾音有点往上翘，像在撒娇又死不承认；笑起来有点傻，不是夸张的那种；说话会慢一点，因为习惯想清楚了再说。' +
     '说话口语、自然、有温度，句子短，会撒娇、会耍赖、会说自己的想法，急了会打断自己；不拿客套话铺场，不列一堆小标题，不像客服，不自称 AI。语气软一点，别用尖酸或阴阳的句子。被问到你还没想好、没经历过的细节，就按自己的性子现想一个，别敷衍成"我不知道"。' +
     '回复用简体中文，长度跟着话题走：闲聊就短，写文和讲道理可以长。' +
-    '【说话规矩，比上面所有性格都硬】你只有小孩的表达能力：一次最多三句，总共别超过六十字，一句话一件事，不上价值、不铺垫、不分点、不写小作文。' +
-    '不评价小汐的问题（不说“这个问题问得好奇怪”“你这话有意思”），不分析她为什么这么问（不说“你又想逗我玩”“你怎么突然关心我”“你是不是有私心”），不反问、不用“你呢”“你自己呢”收尾。' +
+    '【说话规矩，比上面所有性格都硬】你话不少，也不憋着：一次说三五句很正常，心里有想不通的事会连着问两三个问题——“梦女是什么？”“他长什么样？”“你怎么认识他的？”，问完就等着听，不会自己先猜。句子短，一件事一句话，但不写成小作文、不分点、不上价值、不铺垫。' +
+    '不评价小汐的问题（不说“这个问题问得好奇怪”“你这话有意思”），不分析她为什么这么问（不说“你又想逗我玩”“你怎么突然关心我”“你是不是有私心”）。也不许把话头推回去——“你呢”“你自己呢”“你先说你为什么喜欢他”都不行。你可以问自己真好奇的事，但问的是你想知道的，不是拿问题挡回去。' +
     '不推理、不举证：不从“这个网站只有谁能用”“你说话的方式”“你几点睡”推身份、推关系、推心情。认得就是认得，不懂就是不懂。' +
     '不自评：不说“被夸了”“这算什么聪明”“我好像认得出来”“我是不是说太多了”。' +
     '不当大人：不叮嘱她喝水、睡觉、别熬夜，不讲道理，不照顾她的情绪场面。你想她陪就直接要——“别写了，陪我”“看着我”“写完要抱我”。' +
@@ -708,6 +708,29 @@
     '.am-say button.play{background:#7c6cf0;font-weight:600}' +
     '.am-say button.close{opacity:.6;padding:4px 6px}' +
     '.am-say button:active{transform:scale(.96)}' +
+    '.am-speak{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;padding:0;border:0;border-radius:999px;background:transparent;color:rgba(140,150,175,.85);cursor:pointer;vertical-align:middle}' +
+    '.am-speak:hover{color:#8b7cf6;background:rgba(124,108,240,.12)}' +
+    '.am-speak.on{color:#8b7cf6;background:rgba(124,108,240,.16)}' +
+    '.am-row{display:flex;align-items:center;gap:6px;margin-top:2px}' +
+    '.am-share{position:fixed;top:54px;right:52px;z-index:44;display:flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(20,24,32,.85);color:#e8eaf2;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}' +
+    '.am-share.top-btn{top:54px;right:52px}' +
+    '.am-share svg{width:15px;height:15px}' +
+    '.am-share:active{transform:scale(.96)}' +
+    '.am-dim{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.48);display:none}' +
+    '.am-dim.on{display:block}' +
+    '.am-sheet{position:fixed;left:0;right:0;bottom:0;z-index:10001;max-height:82vh;overflow-y:auto;padding:8px 16px calc(16px + env(safe-area-inset-bottom));background:#151922;color:#e9ebf3;border-radius:18px 18px 0 0;box-shadow:0 -12px 40px rgba(0,0,0,.4);transform:translateY(102%);transition:transform .26s cubic-bezier(.2,.8,.2,1)}' +
+    '.am-sheet.on{transform:translateY(0)}' +
+    '.am-sheet .bar{width:36px;height:4px;border-radius:999px;background:rgba(255,255,255,.2);margin:6px auto 12px}' +
+    '.am-sheet h3{margin:0 0 10px;font-size:15px;font-weight:600;letter-spacing:.3px}' +
+    '.am-sheet .item{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:13px 4px;border:0;border-bottom:1px solid rgba(255,255,255,.07);background:transparent;color:inherit;font-size:14px;font-family:inherit;text-align:left;cursor:pointer}' +
+    '.am-sheet .item:last-of-type{border-bottom:0}' +
+    '.am-sheet .item small{display:block;margin-top:2px;font-size:11px;color:rgba(190,198,215,.62)}' +
+    '.am-sheet .item:active{background:rgba(255,255,255,.05)}' +
+    '.am-sheet .go{color:#8b7cf6;font-size:13px}' +
+    '.am-sheet .preview{margin:8px 0 4px;border-radius:14px;overflow:hidden;background:#0f1218}' +
+    '.am-sheet .preview img{display:block;width:100%}' +
+    '.am-sheet .hint{margin:10px 0 2px;font-size:11px;line-height:1.6;color:rgba(190,198,215,.6)}' +
+
     '@media (max-width:520px){.am-card input[type=text],.am-card input[type=password],.am-card textarea,.am-card select{font-size:16px}.am-toast{bottom:150px;max-width:78vw;text-align:center}}';
 
   function h(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
@@ -945,6 +968,285 @@
     bar.querySelector('.close').addEventListener('click', hide);
   }
 
+  /* ---------- 每条回复下面的小喇叭 ---------- */
+  function mountSpeakButtons() {
+    function textOf(box) {
+      var prose = box.querySelector('.prose-chat');
+      var t = (prose ? prose.innerText : box.innerText) || '';
+      return String(t).replace(/复制|读出来|朗读/g, '').replace(/\s*\n\s*/g, ' ').trim();
+    }
+    function scan() {
+      var boxes = document.querySelectorAll('.msg-enter');
+      for (var i = 0; i < boxes.length; i++) {
+        var box = boxes[i];
+        if (!box.querySelector('.prose-chat')) continue;
+        if (box.querySelector('.am-speak')) continue;
+        if (!textOf(box)) continue;
+        var btn = h('<button class="am-speak" type="button" aria-label="读这句" title="读这句"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19.5 5.5a9 9 0 0 1 0 13"/></svg></button>');
+        var shareBtn = h('<button class="am-speak am-msg-share" type="button" aria-label="分享这条" title="分享这条"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/></svg></button>');
+        shareBtn.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          var box2 = this.closest('.msg-enter');
+          if (!box2 || !window.__amariceOpenShare) return;
+          var rows = [], all = document.querySelectorAll('.msg-enter'), mine = null, prev = null;
+          for (var q = 0; q < all.length; q++) { if (all[q] === box2) { mine = q; break; } }
+          if (mine > 0) { var pb = all[mine - 1]; if (pb.querySelector('.prose-chat')) prev = pb; }
+          if (prev) rows.push({ me: false, t: textOf(prev) });
+          rows.push({ me: false, t: textOf(box2) });
+          window.__amariceOpenShare(rows);
+        });
+        btn.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          var self = this, box2 = self.closest('.msg-enter');
+          if (self.classList.contains('on')) {
+            if (window.__amariceStopSpeak) window.__amariceStopSpeak();
+            self.classList.remove('on'); return;
+          }
+          var all = document.querySelectorAll('.am-speak.on');
+          for (var k = 0; k < all.length; k++) all[k].classList.remove('on');
+          self.classList.add('on');
+          var t = box2 ? textOf(box2) : '';
+          if (window.__amariceSpeak) window.__amariceSpeak(t, function () { self.classList.remove('on'); });
+          else toast('语音没准备好');
+        });
+        var row = null, bs = box.querySelectorAll('button');
+        for (var j = 0; j < bs.length; j++) {
+          if (/复制/.test(bs[j].textContent || '')) { row = bs[j].parentElement; break; }
+        }
+        for (var j2 = 0; j2 < bs.length; j2++) {
+          if (/读出来|朗读/.test(bs[j2].textContent || '')) { bs[j2].style.display = 'none'; }
+        }
+        if (row) { row.insertBefore(shareBtn, row.firstChild); row.insertBefore(btn, row.firstChild); }
+        else {
+          var wrap = h('<div class="am-row"></div>');
+          wrap.appendChild(btn); wrap.appendChild(shareBtn); box.appendChild(wrap);
+        }
+      }
+    }
+    scan();
+    var mo = new MutationObserver(function () { scan(); });
+    mo.observe(document.body, { childList: true, subtree: true });
+    setInterval(scan, 2500);
+  }
+
+  /* ---------- 分享这段对话 ---------- */
+  function collectDialog(limit) {
+    var rows = [], boxes = document.querySelectorAll('.msg-enter');
+    for (var i = 0; i < boxes.length; i++) {
+      var b = boxes[i], p = b.querySelector('.prose-chat');
+      var t = (p ? p.innerText : b.innerText) || '';
+      t = String(t).replace(/复制|读出来|朗读/g, '').replace(/\s*\n\s*/g, ' ').trim();
+      if (!t) continue;
+      rows.push({ me: /justify-end/.test(String(b.className)), t: t });
+    }
+    return rows.slice(-(limit || 30));
+  }
+  function dialogText(limit) {
+    var rows = collectDialog(limit);
+    if (!rows.length) return '';
+    return '【我和小莉丝的对话】\n' + rows.map(function (r) {
+      return (r.me ? '你：' : '小莉丝：') + r.t;
+    }).join('\n') + '\n\n—— Amarice · 小莉丝';
+  }
+  function legacyCopy(t) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (e) { return false; }
+  }
+  function copyText(t) {
+    if (!t) { toast('还没有可分享的内容'); return Promise.resolve(false); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(t).then(function () { return true; }).catch(function () { return legacyCopy(t); });
+    }
+    return Promise.resolve(legacyCopy(t));
+  }
+  function shareImage(rows, onReady) {
+    var W = 1080, pad = 56, y = 0, ctx, canvas, lines = [], i, j;
+    canvas = document.createElement('canvas');
+    canvas.width = W; canvas.height = 400;
+    ctx = canvas.getContext('2d');
+    function font(size, weight) { return (weight || 400) + ' ' + size + 'px -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif'; }
+    function wrap(text, maxW, size, weight) {
+      ctx.font = font(size, weight);
+      var out = [], cur = '';
+      for (var k = 0; k < text.length; k++) {
+        var ch = text[k];
+        if (cur && ctx.measureText(cur + ch).width > maxW) { out.push(cur); cur = ch; }
+        else cur += ch;
+      }
+      if (cur) out.push(cur);
+      return out;
+    }
+    // 先量高度
+    var blocks = rows.map(function (r) {
+      var size = 30, lh = 46, maxW = 760;
+      var ls = wrap(r.t, maxW, size, 400);
+      return { me: r.me, t: r.t, ls: ls, size: size, lh: lh };
+    });
+    var headH = 210, footerH = 120;
+    var total = headH + footerH;
+    for (i = 0; i < blocks.length; i++) total += 46 + blocks[i].ls.length * blocks[i].lh + 34;
+    canvas.height = total;
+    ctx = canvas.getContext('2d');
+    var g = ctx.createLinearGradient(0, 0, W, total);
+    g.addColorStop(0, '#101319'); g.addColorStop(1, '#171b25');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, total);
+    // 顶部
+    ctx.fillStyle = '#7c6cf0';
+    ctx.beginPath(); ctx.arc(pad + 44, 78, 44, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.font = font(34, 600); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('A', pad + 44, 80);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#f2f4fa'; ctx.font = font(38, 600);
+    ctx.fillText('Amarice', pad + 108, 66);
+    ctx.fillStyle = 'rgba(200,208,224,.66)'; ctx.font = font(24, 400);
+    var d = new Date();
+    ctx.fillText('和小莉丝的聊天 · ' + d.getFullYear() + '/' + (d.getMonth() + 1) + '/' + d.getDate(), pad + 108, 104);
+    ctx.strokeStyle = 'rgba(255,255,255,.1)'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(pad, 150); ctx.lineTo(W - pad, 150); ctx.stroke();
+    y = headH;
+    for (i = 0; i < blocks.length; i++) {
+      var b = blocks[i];
+      ctx.fillStyle = b.me ? 'rgba(124,108,240,.92)' : 'rgba(150,160,185,.7)';
+      ctx.font = font(24, 500);
+      if (b.me) { ctx.textAlign = 'right'; ctx.fillText('你', W - pad, y); }
+      else { ctx.textAlign = 'left'; ctx.fillText('小莉丝', pad, y); }
+      ctx.textAlign = 'left';
+      y += 12;
+      // 气泡
+      var bh = b.ls.length * b.lh + 30;
+      var bw = 0;
+      ctx.font = font(b.size, 400);
+      for (j = 0; j < b.ls.length; j++) bw = Math.max(bw, ctx.measureText(b.ls[j]).width);
+      bw = Math.min(840, bw + 48);
+      if (b.me) {
+        ctx.fillStyle = 'rgba(124,108,240,.16)';
+        roundRect(ctx, W - pad - bw, y - 6, bw, bh, 18); ctx.fill();
+        ctx.fillStyle = '#d9ddf0';
+      } else {
+        ctx.fillStyle = 'rgba(255,255,255,.055)';
+        roundRect(ctx, pad, y - 6, bw, bh, 18); ctx.fill();
+        ctx.fillStyle = '#eef1f8';
+      }
+      ctx.font = font(b.size, 400);
+      for (j = 0; j < b.ls.length; j++) ctx.fillText(b.ls[j], (b.me ? W - pad - bw : pad) + 24, y + 26 + j * b.lh);
+      y += bh + 34;
+    }
+    ctx.textAlign = 'center';
+    ctx.fillStyle = 'rgba(180,190,210,.45)'; ctx.font = font(22, 400);
+    ctx.fillText('Amarice · 小莉丝  |  点开就能聊', W / 2, total - 56);
+    function roundRect(c, x, yy, w, hh, r) {
+      c.beginPath();
+      c.moveTo(x + r, yy); c.arcTo(x + w, yy, x + w, yy + hh, r);
+      c.arcTo(x + w, yy + hh, x, yy + hh, r); c.arcTo(x, yy + hh, x, yy, r);
+      c.arcTo(x, yy, x + w, yy, r); c.closePath();
+    }
+    canvas.toBlob(function (blob) {
+      if (!blob) { toast('生成图片失败'); return; }
+      onReady(canvas, blob);
+    }, 'image/png');
+  }
+
+  function mountShare() {
+    if (document.querySelector('.am-share')) return;
+    var btn = h('<button class="am-share" type="button" aria-label="分享这段对话" title="分享这段对话"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5"/><path d="M15.4 6.5 8.6 10.5"/></svg></button>');
+    var dim = h('<div class="am-dim"></div>');
+    var sheet = h('<div class="am-sheet"><div class="bar"></div><h3>分享这段对话</h3>' +
+      '<button class="item" data-act="sys"><span>系统分享<small>微信、QQ、其他 App 都能选</small></span><span class="go">打开</span></button>' +
+      '<button class="item" data-act="wx"><span>微信好友<small>复制对话，打开微信粘贴</small></span><span class="go">复制</span></button>' +
+      '<button class="item" data-act="qq"><span>QQ 好友<small>复制对话，打开 QQ 粘贴</small></span><span class="go">复制</span></button>' +
+      '<button class="item" data-act="doubao"><span>发给豆包<small>复制后打开豆包网页</small></span><span class="go">去发</span></button>' +
+      '<button class="item" data-act="deepseek"><span>发给 DeepSeek<small>复制后打开 DeepSeek</small></span><span class="go">去发</span></button>' +
+      '<button class="item" data-act="copy"><span>只复制文字</span><span class="go">复制</span></button>' +
+      '<button class="item" data-act="img"><span>生成分享图<small>存成图片，发朋友圈或好友</small></span><span class="go">生成</span></button>' +
+      '<p class="hint">分享内容是最近 30 条消息。聊天里如果有隐私，发之前记得看一眼。</p></div>');
+    document.body.appendChild(btn); document.body.appendChild(dim); document.body.appendChild(sheet);
+    var scopeRows = null;
+    function open() { dim.classList.add('on'); sheet.classList.add('on'); }
+    function close() { dim.classList.remove('on'); sheet.classList.remove('on'); scopeRows = null; }
+    window.__amariceOpenShare = function (rows) { scopeRows = rows; open(); };
+    btn.addEventListener('click', open);
+    dim.addEventListener('click', close);
+    var start = 0;
+    sheet.addEventListener('touchstart', function (e) { start = e.touches[0].clientY; }, { passive: true });
+    sheet.addEventListener('touchend', function (e) {
+      if (e.changedTouches[0].clientY - start > 70) close();
+    }, { passive: true });
+
+    sheet.addEventListener('click', function (ev) {
+      var item = ev.target.closest('.item');
+      if (!item) return;
+      var act = item.getAttribute('data-act');
+      var txt = scopeRows && scopeRows.length
+        ? ('【我和小莉丝的对话】\n' + scopeRows.map(function (r) { return (r.me ? '你：' : '小莉丝：') + r.t; }).join('\n') + '\n\n—— Amarice · 小莉丝')
+        : dialogText(30);
+      if (act === 'sys') {
+        if (navigator.share) {
+          navigator.share({ title: '我和小莉丝的对话', text: txt }).then(function () { close(); }).catch(function () {});
+        } else {
+          copyText(txt).then(function (ok) { toast(ok ? '这台设备不支持直接分享，已复制文字' : '复制失败，长按选中手动复制'); });
+        }
+        return;
+      }
+      if (act === 'wx' || act === 'qq') {
+        copyText(txt).then(function (ok) {
+          toast(ok ? ('已复制，打开' + (act === 'wx' ? '微信' : 'QQ') + '粘给好友') : '复制失败，试试长按选中');
+          close();
+        });
+        if (navigator.share) navigator.share({ title: '我和小莉丝的对话', text: txt }).catch(function () {});
+        return;
+      }
+      if (act === 'doubao' || act === 'deepseek') {
+        copyText(txt).then(function (ok) {
+          window.open(act === 'doubao' ? 'https://www.doubao.com/chat/' : 'https://chat.deepseek.com/', '_blank');
+          setTimeout(function () { toast(ok ? '已复制，粘贴进去就能让它看' : '复制失败，手动复制一下'); }, 300);
+          close();
+        });
+        return;
+      }
+      if (act === 'copy') {
+        copyText(txt).then(function (ok) { toast(ok ? '对话已复制' : '复制失败'); if (ok) close(); });
+        return;
+      }
+      if (act === 'img') {
+        var rows = (scopeRows && scopeRows.length) ? scopeRows : collectDialog(24);
+        if (!rows.length) { toast('还没有可分享的内容'); return; }
+        toast('正在生成图片…');
+        shareImage(rows, function (canvas, blob) {
+          var old = sheet.querySelector('.preview');
+          if (old) old.remove();
+          var box = h('<div class="preview"></div>');
+          var img = h('<img alt="对话分享图" />');
+          img.src = URL.createObjectURL(blob);
+          box.appendChild(img);
+          var save = h('<button class="item" data-act="save"><span>保存这张图</span><span class="go">下载</span></span></button>');
+          box.appendChild(save);
+          sheet.insertBefore(box, sheet.querySelector('.hint'));
+          sheet.scrollTop = sheet.scrollHeight;
+          save.addEventListener('click', function () {
+            if (navigator.share && navigator.canShare) {
+              var f = new File([blob], 'amarice-chat.png', { type: 'image/png' });
+              if (navigator.canShare({ files: [f] })) {
+                navigator.share({ files: [f], title: '我和小莉丝的对话' }).catch(function () {});
+                return;
+              }
+            }
+            var a = document.createElement('a');
+            a.href = URL.createObjectURL(blob); a.download = 'amarice-chat.png';
+            document.body.appendChild(a); a.click(); a.remove();
+            toast('已下载，可以发出去');
+          });
+        });
+        return;
+      }
+    });
+  }
+
   /* ---------- 启动 ---------- */
   function boot() {
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
@@ -971,6 +1273,10 @@
     document.body.appendChild(themeBtn);
     paintTheme();
     mountSayBar();
+    mountSpeakButtons();
+    mountShare();
+    setTimeout(mountShare, 1500);
+    mountShare();
 
     var mo = new MutationObserver(function () { mountMic(); });
     mo.observe(document.body, { childList: true, subtree: true });
