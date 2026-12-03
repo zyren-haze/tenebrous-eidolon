@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.35",
+  "versionCode": 38,
+  "versionName": "1.36",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "一起听卡片可换背景、他的头像在左；散步陪伴开关，距离5米-200公里；新增MiniMax生图页（可填API Key）；他会文字+表情+图片混合回复并追加一条；引用图片显示缩略图；通话按钮低饱和。"
+  "notes": "生图移进聊天：输入栏✦和加号「让他画」，他画完直接把图发进聊天；长按图片可「让他看看这张」；双人听歌可换背景、他在左；散步陪伴开关；混合回复。"
 }
