@@ -1,4 +1,4 @@
-const CACHE = 'selene-v7'
+const CACHE = 'selene-v8'
 self.addEventListener('install', e => {
   self.skipWaiting()
 })
