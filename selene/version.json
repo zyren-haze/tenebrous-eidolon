@@ -1,1 +1,1 @@
-{"versionCode":15,"versionName":"1.13","notes":"提示音改用 SoundPool 走媒体音量，绕开通知静音；设置页「试听」会显示实际媒体音量和播放结果。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{"versionCode":16,"versionName":"1.14","notes":"新增已读不回、TA 撤回消息后补发；长按 TA 的消息也能手动让他撤回。提示音 1.13 已改为 SoundPool 媒体音量。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
