@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.29",
+  "versionCode": 32,
+  "versionName": "1.30",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "通话记录即时显示；小窗更小更圆、离边缘更远；通话背景改用原生相册选图；通话里显示的是你给他的昵称；新增收藏消息、默认主动发表情和图片、低饱和开场动画。"
+  "notes": "通话记录即时显示；小窗更小更圆并移到右下角留边；通话背景改用原生相册选图；通话里显示你给他的昵称；新增收藏消息、默认主动发表情和图片、低饱和开场动画。"
 }
