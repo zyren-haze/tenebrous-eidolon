@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.26",
+  "versionCode": 29,
+  "versionName": "1.27",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "通话头像改用聊天头像；免提可开可关；通话可以缩成小窗并展开；查岗通话会先请求相机权限，允许后再拍；设置页新增通话背景上传，可换图或恢复默认。"
+  "notes": "挂断后聊天会留下通话记录和时长；小窗改成比发送键稍大的小矩形；通话背景选图按钮修复，背景遮罩调淡，换图后能直接看到。"
 }
