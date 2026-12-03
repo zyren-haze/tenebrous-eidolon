@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "1.37.4",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1374.apk",
-  "notes": "移除所有内置“刚拍的”占位图；他发图只发真实图库里的图，没有就不发，并且发图不配文字。"
+  "versionCode": 44,
+  "versionName": "1.37.5",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1375.apk",
+  "notes": "字卡随机时避开最近用过的几句，减少连续重复；字卡池只有一张时仍会重复。"
 }
