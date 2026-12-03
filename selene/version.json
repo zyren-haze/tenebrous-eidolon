@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "1.37.5",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1375.apk",
-  "notes": "字卡随机时避开最近用过的几句，减少连续重复；字卡池只有一张时仍会重复。"
+  "versionCode": 45,
+  "versionName": "1.37.6",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1376.apk",
+  "notes": "取消字卡分类，所有字卡合并到一个字卡库；新增/删除/批量操作不再需要选分类。"
 }
