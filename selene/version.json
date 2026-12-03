@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "1.37.2",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1372.apk",
-  "notes": "关掉生图面板后仍继续画完；首页/聊天列表可上下滑；生图面板可滚动/下滑关闭。"
+  "versionCode": 42,
+  "versionName": "1.37.3",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1373.apk",
+  "notes": "他画的图统一为儿童蜡笔简笔画；回复最多一条文字，偶尔加一个表情或追一句。"
 }
