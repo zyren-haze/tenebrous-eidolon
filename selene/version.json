@@ -2,5 +2,5 @@
   "versionCode": 37,
   "versionName": "1.35",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "双人听歌页加入背景：使用你设置的聊天/壁纸背景，并给双头像卡片加上细点底纹；他的头像移到左边，我的在右边。"
+  "notes": "一起听卡片可换背景、他的头像在左；散步陪伴开关，距离5米-200公里；新增MiniMax生图页（可填API Key）；他会文字+表情+图片混合回复并追加一条；引用图片显示缩略图；通话按钮低饱和。"
 }
