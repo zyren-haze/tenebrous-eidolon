@@ -1,6 +1,1 @@
-{
-  "versionCode": 33,
-  "versionName": "1.31",
-  "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "小窗真圆角、可拖动；我打给他改为他接听/他可挂断；聊天设置里可直接换通话背景；听歌页改成会保存的完整歌单，支持收藏、单曲循环、随机播放和互相邀请。"
-}
+{"versionCode": 34, "versionName": "1.32", "apk": "SeleneLock.apk", "notes": "去黑圆球·统一蓝色背景·低饱和·加歌入口·花园·他随机邀请"}
