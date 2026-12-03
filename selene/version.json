@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.32",
+  "versionCode": 35,
+  "versionName": "1.33",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "去掉通话/查岗/锁机的黑色大圆球；通话全屏、小窗、锁机统一用蓝色通话背景；按钮低饱和；听歌页右上角可直接加歌；花园可种花、收花、包花束；他随机邀请一起听。"
+  "notes": "花园入口放到首页；听歌页顶部加歌单按钮和搜索，能看见每一首加过的歌；歌单移到上方并支持搜索；新增花园页面。"
 }
