@@ -1,1 +1,1 @@
-{"versionCode":25,"versionName":"1.23","notes":"查岗弹窗新增「拍一下周围给他看」：调用系统相机拍照，压成小图后作为报备照片发回聊天；取消或未拍成会稍后再问。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{"versionCode":26,"versionName":"1.24","notes":"新增两种来电：微信式语音通话（接听/挂断/计时/静音，预置台词语音播报）；查岗通话（接听后拍周围，照片回报备）。查岗闹钟有概率直接转为来电。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
