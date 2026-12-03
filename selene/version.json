@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "1.37.6",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1376.apk",
-  "notes": "取消字卡分类，所有字卡合并到一个字卡库；新增/删除/批量操作不再需要选分类。"
+  "versionCode": 46,
+  "versionName": "1.37.7",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1377.apk",
+  "notes": "他的画随机切换简笔、蜡笔涂鸦、圆珠笔涂鸦、铅笔草图、马克笔涂鸦，统一保持粗糙简单。"
 }
