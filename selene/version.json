@@ -1,1 +1,1 @@
-{"versionCode":13,"versionName":"1.11","notes":"新增批量加相册、批量加表情包、表情包加字/换图/删除与多选删除；字卡支持批量删除；设置页新增查岗入口和「现在问一次」。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{"versionCode":14,"versionName":"1.12","notes":"提示音改为 APK 内原生音频，不再依赖 WebView 的 WebAudio；设置页新增「试听」。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
