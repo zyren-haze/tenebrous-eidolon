@@ -1,1 +1,1 @@
-{"versionCode":14,"versionName":"1.12","notes":"提示音改为 APK 内原生音频，不再依赖 WebView 的 WebAudio；设置页新增「试听」。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{"versionCode":15,"versionName":"1.13","notes":"提示音改用 SoundPool 走媒体音量，绕开通知静音；设置页「试听」会显示实际媒体音量和播放结果。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
