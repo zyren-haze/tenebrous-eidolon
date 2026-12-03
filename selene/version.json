@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.33",
+  "versionCode": 36,
+  "versionName": "1.34",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "花园入口放到首页；听歌页顶部加歌单按钮和搜索，能看见每一首加过的歌；歌单移到上方并支持搜索；新增花园页面。"
+  "notes": "首页顶部固定花园/记录入口；记录页支持24小时睡眠条、双方每日心情、例假记录；双人听歌改成双头像+耳机线+相距/时长界面；一起听邀请进聊天，可接受/拒绝；引用表情包显示原图；他会发图片和emoji；通话按钮再次降饱和。"
 }
