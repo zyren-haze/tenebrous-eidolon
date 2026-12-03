@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.30",
+  "versionCode": 33,
+  "versionName": "1.31",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "通话记录即时显示；小窗更小更圆并移到右下角留边；通话背景改用原生相册选图；通话里显示你给他的昵称；新增收藏消息、默认主动发表情和图片、低饱和开场动画。"
+  "notes": "小窗真圆角、可拖动；我打给他改为他接听/他可挂断；聊天设置里可直接换通话背景；听歌页改成会保存的完整歌单，支持收藏、单曲循环、随机播放和互相邀请。"
 }
