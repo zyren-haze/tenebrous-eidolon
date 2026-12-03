@@ -1,1 +1,1 @@
-{"versionCode":9,"versionName":"1.7","notes":"锁手机 App 也改为写理由、由他决定放行 5–15 分钟，到点重新盯；启动自动清旧网页缓存；聊天/信件/朋友圈只用你的字卡拼句。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{"versionCode":10,"versionName":"1.8","notes":"不再在 Selene 站内锁自己；只锁你手机里的其他 App。锁机频率降低到至少一小时一次；锁屏会写又打开哪个 App，按你发的理由和语气决定放不放。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
