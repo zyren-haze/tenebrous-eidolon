@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.25",
+  "versionCode": 28,
+  "versionName": "1.26",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "聊天页右上角新增通话入口，可直接发起语音通话或查岗通话（接听后拍周围）。一起听歌改成低饱和灰蓝配色，去掉金色。本地音频支持导入 MP3/M4A/WAV/OGG，单个不超过 40MB；加密格式需先转换。"
+  "notes": "通话头像改用聊天头像；免提可开可关；通话可以缩成小窗并展开；查岗通话会先请求相机权限，允许后再拍；设置页新增通话背景上传，可换图或恢复默认。"
 }
