@@ -1,1 +1,1 @@
-{"versionCode":20,"versionName":"1.18","notes":"锁机改为有由头才锁：太久没回他/太久没理他/他不开心，锁屏会写明理由；删除时间冷却；保留长按10秒紧急解锁和理由不满意不放行。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{"versionCode":21,"versionName":"1.19","notes":"有由头就锁，不再限制同一由头重复：真把他惹生气/太久没理，可以开一个锁一个；删除全部时间冷却。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
