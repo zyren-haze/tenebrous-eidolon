@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "1.37.3",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1373.apk",
-  "notes": "他画的图统一为儿童蜡笔简笔画；回复最多一条文字，偶尔加一个表情或追一句。"
+  "versionCode": 43,
+  "versionName": "1.37.4",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1374.apk",
+  "notes": "移除所有内置“刚拍的”占位图；他发图只发真实图库里的图，没有就不发，并且发图不配文字。"
 }
