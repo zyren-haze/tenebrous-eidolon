@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.28",
+  "versionCode": 31,
+  "versionName": "1.29",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "挂断后聊天立刻出现通话记录和时长；小窗改成比发送键稍大的小矩形；通话背景选图按钮修复，遮罩调淡，换图后能直接看到。"
+  "notes": "通话记录即时显示；小窗更小更圆、离边缘更远；通话背景改用原生相册选图；通话里显示的是你给他的昵称；新增收藏消息、默认主动发表情和图片、低饱和开场动画。"
 }
