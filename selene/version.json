@@ -1,1 +1,6 @@
-{"versionCode":26,"versionName":"1.24","notes":"新增两种来电：微信式语音通话（接听/挂断/计时/静音，预置台词语音播报）；查岗通话（接听后拍周围，照片回报备）。查岗闹钟有概率直接转为来电。","url":"https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"}
+{
+  "versionCode": 27,
+  "versionName": "1.25",
+  "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
+  "notes": "聊天页右上角新增通话入口，可直接发起语音通话或查岗通话（接听后拍周围）。一起听歌改成低饱和灰蓝配色，去掉金色。本地音频支持导入 MP3/M4A/WAV/OGG，单个不超过 40MB；加密格式需先转换。"
+}
