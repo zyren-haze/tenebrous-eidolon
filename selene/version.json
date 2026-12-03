@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.27",
+  "versionCode": 30,
+  "versionName": "1.28",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "挂断后聊天会留下通话记录和时长；小窗改成比发送键稍大的小矩形；通话背景选图按钮修复，背景遮罩调淡，换图后能直接看到。"
+  "notes": "挂断后聊天立刻出现通话记录和时长；小窗改成比发送键稍大的小矩形；通话背景选图按钮修复，遮罩调淡，换图后能直接看到。"
 }
