@@ -1,6 +1,6 @@
 {
   "versionCode": 40,
   "versionName": "1.37.1",
-  "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1371.apk",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1371.apk",
   "notes": "生图面板改成可滚动、可下滑关闭；回复控量、主动画、图片本地化保持。"
 }
