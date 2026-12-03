@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "1.36",
+  "versionCode": 39,
+  "versionName": "1.37",
   "apkUrl": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "notes": "生图移进聊天：输入栏✦和加号「让他画」，他画完直接把图发进聊天；长按图片可「让他看看这张」；双人听歌可换背景、他在左；散步陪伴开关；混合回复。"
+  "notes": "聊天生图：按需让他画+偶尔主动画；生成图转本地数据避免链接过期；回复数量收敛为最多2条文字+1个媒体+偶尔追一句；替换过淡示例图；长按图片审图。"
 }
