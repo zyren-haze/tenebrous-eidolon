@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "1.37.9",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1379.apk",
-  "notes": "首页花园/记录改成第二页图标；记录改成日历，每天点开看睡眠/心情/小分析；散步累计公里；花园花色更艳；一起听可主动断开。"
+  "versionCode": 49,
+  "versionName": "1.38.0",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1380.apk",
+  "notes": "查岗改为精确闹钟；锁屏/息屏也会亮屏尝试弹窗，不再直接跳过；划掉后台会安排自拉起；锁机设置新增精确闹钟授权。"
 }
