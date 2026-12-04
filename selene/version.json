@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "1.37.7",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1377.apk",
-  "notes": "他的画随机切换简笔、蜡笔涂鸦、圆珠笔涂鸦、铅笔草图、马克笔涂鸦，统一保持粗糙简单。"
+  "versionCode": 47,
+  "versionName": "1.37.8",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1378.apk",
+  "notes": "首页第二页三列小图标；听歌会被拒绝/太久不听会离开；记录可备份恢复；花园花种增多，送花生成花束图。"
 }
