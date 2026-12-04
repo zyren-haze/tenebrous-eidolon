@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "1.38.0",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1380.apk",
-  "notes": "查岗改为精确闹钟；锁屏/息屏也会亮屏尝试弹窗，不再直接跳过；划掉后台会安排自拉起；锁机设置新增精确闹钟授权。"
+  "versionCode": 50,
+  "versionName": "1.38.1",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1381.apk",
+  "notes": "锁屏/通话/查岗改成深蓝浅蓝配色，去掉灰黑层；记录日历显示双方心情，分析分「你/他」；睡眠心情即时保存，每天固定一份；首页右下角花园卡片移除。"
 }
