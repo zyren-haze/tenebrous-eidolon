@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "1.38.1",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1381.apk",
-  "notes": "锁屏/通话/查岗改成深蓝浅蓝配色，去掉灰黑层；记录日历显示双方心情，分析分「你/他」；睡眠心情即时保存，每天固定一份；首页右下角花园卡片移除。"
+  "versionCode": 51,
+  "versionName": "1.38.2",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1382.apk",
+  "notes": "锁机页原因改为清晰可见的浅蓝原因条，浅色文字加深；试功能改为 5 秒预览、不会真锁；查岗页改成同款浅蓝；收藏并入记录页，点开可全屏查看；例假显示为他也能看到；修复记录数据与私密记录互相覆盖的问题。"
 }
