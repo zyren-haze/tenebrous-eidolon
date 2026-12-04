@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "1.38.3",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1383.apk",
-  "notes": "通话页改为和锁机页同款浅蓝；彻底移除通话 AI 语音和提示音；设置页新增「锁机设置 · 悬浮窗 / 权限」直达入口；报备、解锁理由、听歌邀请、问卷、送花以卡片消息留在聊天里，不再单独分组。"
+  "versionCode": 54,
+  "versionName": "1.38.5",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1385.apk",
+  "notes": "新增仿微信消息提醒：不在聊天页时顶部弹出横幅，退到后台用系统通知 + 新的「叮咚」提示音；首页头像改成两个人的合照（他 + 你）；聊天里一次可以选多张图发送。"
 }
