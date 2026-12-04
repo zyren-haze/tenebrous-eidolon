@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "1.38.2",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1382.apk",
-  "notes": "锁机页原因改为清晰可见的浅蓝原因条，浅色文字加深；试功能改为 5 秒预览、不会真锁；查岗页改成同款浅蓝；收藏并入记录页，点开可全屏查看；例假显示为他也能看到；修复记录数据与私密记录互相覆盖的问题。"
+  "versionCode": 52,
+  "versionName": "1.38.3",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1383.apk",
+  "notes": "通话页改为和锁机页同款浅蓝；彻底移除通话 AI 语音和提示音；设置页新增「锁机设置 · 悬浮窗 / 权限」直达入口；报备、解锁理由、听歌邀请、问卷、送花收进「小程序」，与聊天记录分开。"
 }
