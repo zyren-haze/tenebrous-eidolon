@@ -1,6 +1,6 @@
 {
   "versionCode": 64,
   "versionName": "1.39.5",
-  "notes": "查岗：他发卡→你拍给他→他回一句收到；朋友圈只用你的字卡；一起听不再卡",
+  "notes": "音频改成本地缓存播放（不再每 1.5 秒整包存档卡住声音）；查岗：他发卡→你拍→他回一句",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1395.apk"
 }
