@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "1.38.6",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1386.apk",
-  "notes": "关掉 App 以后他也会自己发消息：原生层每 25–50 分钟弹一次他的通知，并记录下来，等你回来补进聊天。网页侧主动行为改成全页面生效（不再只在聊天页），间隔可调，另加了「让他现在就主动一次」；补上锁机放行时的三段对话记录。"
+  "versionCode": 56,
+  "versionName": "1.38.7",
+  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1387.apk",
+  "notes": "查岗弹窗新增「在上课 / 在吃饭 / 在休息 / 在忙」一键报备，不用再打字；网页侧修好收藏里图片显示为空，锁机写申请可一键选理由。"
 }
