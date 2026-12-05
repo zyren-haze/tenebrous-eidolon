@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "1.39.9",
-  "notes": "改用原生播放器放歌；报备前他会先说一句；朋友圈可以对某条评论回复",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1399.apk"
+  "versionCode": 67,
+  "versionName": "1.39.10",
+  "notes": "原生放不了的歌自动退回网页播放；音频缓存按格式命名",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13910.apk"
 }
