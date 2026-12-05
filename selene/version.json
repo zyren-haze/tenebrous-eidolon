@@ -1,6 +1,6 @@
 {
   "versionCode": 67,
   "versionName": "1.39.10",
-  "notes": "原生放不了的歌自动退回网页播放；音频缓存按格式命名",
+  "notes": "歌曲改为边下边播，不再等整首；播完自动下一首；他查岗时原生弹窗一起弹",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13910.apk"
 }
