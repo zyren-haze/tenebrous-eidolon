@@ -1,6 +1,5 @@
 {
-  "versionCode": 57,
-  "versionName": "1.38.8",
-  "apkUrl": "https://raw.githubusercontent.com/zyren-haze/tenebrous-eidolon/main/selene/SeleneLock-1388.apk",
-  "notes": "锁机放行/拒绝时把「你写的申请理由」一起带到网页，档案里不再出现「你还没写申请」；他的睡眠改成每天真正不同；收藏图片改成当场存成 dataURL，不再只显示「图片记录」。"
+  "versionCode": 58,
+  "versionName": "1.38.9",
+  "notes": "锁机不再连环锁：真锁前先看节奏（3 小时内锁过就跳过、一天最多 2 次），网页端也不会再假装锁了；网站整体更顺，视频卡直接用视频画面当封面，B站/抖音能跳 App。"
 }
