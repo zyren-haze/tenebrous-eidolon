@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "1.39.10",
-  "notes": "歌曲改为边下边播，不再等整首；播完自动下一首；他查岗时原生弹窗一起弹",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13910.apk"
+  "versionCode": 68,
+  "versionName": "1.39.11",
+  "notes": "歌单可提前下载到本地；开 App 不再自己响、也不会两个播放器一起放",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13911.apk"
 }
