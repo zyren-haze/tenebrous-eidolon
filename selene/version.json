@@ -1,5 +1,1 @@
-{
-  "versionCode": 60,
-  "versionName": "1.39.1",
-  "notes": "联网搜视频不用填任何 Key 了：内置 B 站搜索，按话术里的关键词实时找视频，标题/封面/链接都拿得到；搜不到会退回云片单。"
-}
+{"versionCode": 61, "versionName": "1.39.2"}
