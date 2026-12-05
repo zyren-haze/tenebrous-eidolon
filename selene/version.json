@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "1.39.8",
-  "notes": "歌曲先由原生下到本地再由页面播放，一起听不再断续；朋友圈只用你的字卡；查岗他发→你拍→他回",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1398.apk"
+  "versionCode": 66,
+  "versionName": "1.39.9",
+  "notes": "改用原生播放器放歌；报备前他会先说一句；朋友圈可以对某条评论回复",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1399.apk"
 }
