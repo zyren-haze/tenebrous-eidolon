@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "1.39.11",
-  "notes": "歌单可提前下载到本地；开 App 不再自己响、也不会两个播放器一起放",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13911.apk"
+  "versionCode": 69,
+  "versionName": "1.39.12",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13912.apk",
+  "notes": "音乐：点歌即播、不再双引擎叠音、远程直链流式"
 }
