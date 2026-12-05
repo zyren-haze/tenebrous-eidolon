@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "1.39.5",
-  "notes": "音频改成本地缓存播放（不再每 1.5 秒整包存档卡住声音）；查岗：他发卡→你拍→他回一句",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1395.apk"
+  "versionCode": 65,
+  "versionName": "1.39.8",
+  "notes": "歌曲先由原生下到本地再由页面播放，一起听不再断续；朋友圈只用你的字卡；查岗他发→你拍→他回",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1398.apk"
 }
