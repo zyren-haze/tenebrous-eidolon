@@ -1,1 +1,6 @@
-{"versionCode": 63, "versionName": "1.39.4"}
+{
+  "versionCode": 64,
+  "versionName": "1.39.5",
+  "notes": "修一起听卡顿、朋友圈只用你自己的字卡、报备文字不丢、报备后他会应一声",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1395.apk"
+}
