@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "1.39.12",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13912.apk",
-  "notes": "音乐：点歌即播、不再双引擎叠音、远程直链流式"
+  "versionCode": 70,
+  "versionName": "1.39.13",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13913.apk",
+  "notes": "视频卡自动用视频本身的第一帧当封面"
 }
