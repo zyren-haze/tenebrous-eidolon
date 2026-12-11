@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk",
-  "notes": "默认版：全默认设置，低饱和主题色"
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "notes": "修音乐没声音：放开 http 音源、播放器挂到页面、播放失败会提示原因",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
