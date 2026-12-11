@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "1.39.14",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13914.apk",
-  "notes": "报备必应一声，卡片显示他到底看没看"
+  "versionCode": 72,
+  "versionName": "1.39.15",
+  "notes": "音乐没声音的处理：http 音源不再被系统拦，播放器挂到页面上，失败会直接告诉你原因",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13915.apk"
 }
