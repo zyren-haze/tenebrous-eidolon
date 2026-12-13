@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "notes": "默认版改用独立的页面文件，和制作者的个人版彻底分开，以后不再跟着变",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "notes": "修复通话悬浮小窗点下去整台手机点不动、挂断也点不到的问题（小窗改成独立窗口，拖动不再改尺寸）",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
