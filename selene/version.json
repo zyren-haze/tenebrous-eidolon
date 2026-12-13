@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "1.39.15",
-  "notes": "音乐没声音的处理：http 音源不再被系统拦，播放器挂到页面上，失败会直接告诉你原因",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13915.apk"
+  "versionCode": 73,
+  "versionName": "1.39.16",
+  "notes": "修复通话悬浮小窗点下去整台手机点不动、挂断也点不到的问题（小窗改成独立窗口，拖动不再改尺寸）",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13916.apk"
 }
