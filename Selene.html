@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#111114" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Selene</title>
+    <style>
+      /* 首屏占位：页面还在下载时先给个东西看，别白屏 */
+      html, body { margin: 0; padding: 0; height: 100%; background: #edeff2; }
+      #boot {
+        position: fixed; inset: 0; z-index: 9999;
+        display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 9px;
+        background: #edeff2; color: #6d7178;
+        font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif;
+        transition: opacity .28s ease;
+      }
+      #boot.out { opacity: 0; }
+      #boot .m {
+        width: 54px; height: 54px; border-radius: 50%;
+        background: #fff; box-shadow: 0 8px 22px rgba(40,44,52,.07);
+        display: grid; place-items: center;
+        font-family: 'Songti SC', 'Noto Serif SC', serif;
+        font-size: 21px; color: #8b8f96; margin-bottom: 4px;
+      }
+      #boot .t { font-size: 12.5px; letter-spacing: .26em; color: #7c818a; }
+      #boot .s { font-size: 10.5px; color: #a6abb5; letter-spacing: .04em; }
+      #boot .bar {
+        width: 108px; height: 2px; border-radius: 2px; overflow: hidden;
+        background: rgba(40,52,68,.07); margin-top: 8px;
+      }
+      #boot .bar i {
+        display: block; width: 38%; height: 100%; border-radius: 2px;
+        background: #b9bdc3; animation: bootLoad 1.5s cubic-bezier(.4,0,.2,1) infinite;
+      }
+      @keyframes bootLoad {
+        0% { transform: translateX(-110%); }
+        100% { transform: translateX(320%); }
+      }
+      #bootRetry {
+        display: none; margin-top: 18px;
+        padding: 9px 26px; border-radius: 999px;
+        background: #fff; color: #5f646c; font-size: 12px; letter-spacing: .06em;
+        border: 1px solid rgba(40,52,68,.1); box-shadow: 0 6px 18px rgba(40,44,52,.06);
+        font-family: inherit;
+      }
+      #bootRetry.on { display: inline-block; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DH5jo4B4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dt7WKT_T.css" media="print" onload="this.media='all';window.__css=1" onerror="this.media='all';window.__css=1">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="boot">
+      <div class="m">S</div>
+      <div class="t">SELENE</div>
+      <div class="s" id="bootTip">正在打开</div>
+      <div class="bar"><i></i></div>
+      <button id="bootRetry" onclick="location.reload()">重试</button>
+    </div>
+    <script>
+      setTimeout(function () {
+        var tip = document.getElementById('bootTip')
+        if (tip) tip.textContent = '网络有点慢，还在下'
+      }, 9000)
+      setTimeout(function () {
+        var tip = document.getElementById('bootTip')
+        if (tip) tip.textContent = '卡住了。点下面重试'
+        var btn = document.getElementById('bootRetry')
+        if (btn) btn.classList.add('on')
+      }, 20000)
+    </script>
+  </body>
+</html>
