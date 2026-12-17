@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "1.39.16",
-  "notes": "修复通话悬浮小窗点下去整台手机点不动、挂断也点不到的问题（小窗改成独立窗口，拖动不再改尺寸）",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-13916.apk"
+  "versionCode": 75,
+  "versionName": "1.39.18",
+  "notes": "夜间模式整体变暗（主题色不再把浅色背景塞回来）；入口每次启动都取最新页面，更新不用等缓存",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
