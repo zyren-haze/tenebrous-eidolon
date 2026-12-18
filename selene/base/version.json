@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "notes": "查岗层可关闭（右上✕/返回键/点背景）；返回键先关浮层再回首页；主页加载失败自动重试",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "notes": "同步个人版的修复：应用内更新、导出写文件、闪退兜底、启动省内存。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
