@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "notes": "修复通话悬浮小窗点下去整台手机点不动、挂断也点不到的问题（小窗改成独立窗口，拖动不再改尺寸）",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "notes": "查岗层可关闭（右上✕/返回键/点背景）；返回键先关浮层再回首页；主页加载失败自动重试",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
