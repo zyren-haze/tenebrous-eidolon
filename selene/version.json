@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "1.39.19",
-  "notes": "查岗层加了右上关闭按钮，点空白也能挂断；安卓返回键改为先关浮层再回首页；主页加载失败会自动重试两次",
+  "versionCode": 80,
+  "versionName": "1.39.23",
+  "notes": "这次要装新包才生效：应用内更新弹窗、字卡导出真正写文件到 Download/Selene、闪退兜底（渲染进程崩了自动重开界面）、启动只恢复最近 24 张图、清缓存只做一次。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
