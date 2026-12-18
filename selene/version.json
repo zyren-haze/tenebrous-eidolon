@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "1.39.18",
-  "notes": "夜间模式整体变暗（主题色不再把浅色背景塞回来）；入口每次启动都取最新页面，更新不用等缓存",
+  "versionCode": 76,
+  "versionName": "1.39.19",
+  "notes": "查岗层加了右上关闭按钮，点空白也能挂断；安卓返回键改为先关浮层再回首页；主页加载失败会自动重试两次",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
