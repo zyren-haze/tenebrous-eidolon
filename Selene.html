@@ -51,8 +51,8 @@
       }
       #bootRetry.on { display: inline-block; }
     </style>
-    <script type="module" crossorigin src="./assets/index-B4JpKUrx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CFkSi_lR.css" media="print" onload="this.media='all';window.__css=1" onerror="this.media='all';window.__css=1">
+    <script type="module" crossorigin src="./assets/index-D0G-g2S8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CcGzj9lY.css" media="print" onload="this.media='all';window.__css=1" onerror="this.media='all';window.__css=1">
   </head>
   <body>
     <div id="app"></div>
@@ -64,16 +64,30 @@
       <button id="bootRetry" onclick="location.reload()">重试</button>
     </div>
     <script>
-      setTimeout(function () {
+      /* 资源拉不下来（Pages 抖动、信号差）时别干等：自动带新参数重试一次，
+         还不行再让人点按钮。以前会一直卡在占位页，看起来就是"卡退"。 */
+      (function () {
         var tip = document.getElementById('bootTip')
-        if (tip) tip.textContent = '网络有点慢，还在下'
-      }, 9000)
-      setTimeout(function () {
-        var tip = document.getElementById('bootTip')
-        if (tip) tip.textContent = '卡住了。点下面重试'
-        var btn = document.getElementById('bootRetry')
-        if (btn) btn.classList.add('on')
-      }, 20000)
+        function alive() { return !document.getElementById('boot') }
+        var retried = false
+        try { retried = sessionStorage.getItem('selene:bootRetry') === '1' } catch (e) {}
+        setTimeout(function () {
+          if (alive()) return
+          if (tip) tip.textContent = '网络有点慢，还在下'
+        }, 5000)
+        setTimeout(function () {
+          if (alive() || retried) return
+          try { sessionStorage.setItem('selene:bootRetry', '1') } catch (e) {}
+          var u = location.href.replace(/[?&]r=\d+/, '')
+          location.replace(u + (u.indexOf('?') >= 0 ? '&' : '?') + 'r=' + Date.now())
+        }, 9000)
+        setTimeout(function () {
+          if (alive()) return
+          if (tip) tip.textContent = '卡住了。点下面重试'
+          var btn = document.getElementById('bootRetry')
+          if (btn) btn.classList.add('on')
+        }, 16000)
+      })()
     </script>
   </body>
 </html>
