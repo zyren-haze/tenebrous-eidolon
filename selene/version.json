@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "1.39.23",
-  "notes": "这次要装新包才生效：应用内更新弹窗、字卡导出真正写文件到 Download/Selene、闪退兜底（渲染进程崩了自动重开界面）、启动只恢复最近 24 张图、清缓存只做一次。",
+  "versionCode": 81,
+  "versionName": "1.39.24",
+  "notes": "修「导入字卡」点了没反应 / 导不进：文件选择器改成自己造，手机上 .json 不再被置灰；导入也认备份文件和一行一句的纯文本。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
