@@ -1,6 +1,6 @@
 {
-  "versionCode": 83,
-  "versionName": "1.39.26",
-  "notes": "修好了两件一直反复的事：①改最长等待后重启回旧数字；②导入新字卡后重启又冒出旧卡。这次是把根因堵死（旧配置备份会把旧设置和旧卡库灌回来）。升级后请重新导入一次你的字卡库，从那以后不会再复活。",
+  "versionCode": 84,
+  "versionName": "1.39.27",
+  "notes": "新增「陪伴」页：她在做什么、番茄钟、睡觉、六种可混的白噪音。新增拼卡：一条消息把几张卡用空格接起来，最多 4 条。全局称呼改成她。顺手降了一点卡顿。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
