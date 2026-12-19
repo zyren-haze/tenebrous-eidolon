@@ -1,6 +1,6 @@
 {
-  "versionCode": 89,
-  "versionName": "1.39.32",
-  "notes": "拉黑不再乱扣帽子：说「讨厌你」「烦死了」这种，现在算撒娇或赌气，几乎不加怨气，永远拉黑不了；只有真的连骂狠话（滚、闭嘴、去死这种）连着来，才会走到拉黑。",
+  "versionCode": 90,
+  "versionName": "1.39.33",
+  "notes": "本地歌曲只收 mp3：选别的格式会直接提示，不再传到一半放不出来。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
