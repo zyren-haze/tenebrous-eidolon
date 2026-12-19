@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "1.39.33",
-  "notes": "本地歌曲只收 mp3：选别的格式会直接提示，不再传到一半放不出来。",
+  "versionCode": 92,
+  "versionName": "1.39.34",
+  "notes": "卡顿根因修掉了：以前每改一个字，700 毫秒后都要把整个相册和表情包序列化一遍再存，攒了几百张图就是几十兆，主线程堵死才卡。现在图片表情单独存，打字只写小份数据。顺带补了删除：相册长按照片即删，素材库和表情库每张右上角有 ✕。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
