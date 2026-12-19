@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "notes": "相册瘦身，降低启动内存，缓解闪退。",
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "notes": "新增「书」：导入 txt/epub 离线阅读。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
