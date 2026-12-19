@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "notes": "修掉更新或重启后被删字卡复活的问题。",
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "notes": "拉黑判定放宽：赌气、撒娇的话不再累积怨气。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
