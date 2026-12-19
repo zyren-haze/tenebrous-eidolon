@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "notes": "卡顿修复 + 相册/素材库/表情包删除。",
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "notes": "修更新后名字/签名丢失。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
