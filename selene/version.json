@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "1.39.31",
-  "notes": "修掉「更新后删掉的字卡又冒出来」：以前每次启动都会把你删过的旧卡从旧备份里补回库，现在删掉就是删掉，删分类也一并记下；只有卡库整个空了才会去备份里捞。",
+  "versionCode": 89,
+  "versionName": "1.39.32",
+  "notes": "拉黑不再乱扣帽子：说「讨厌你」「烦死了」这种，现在算撒娇或赌气，几乎不加怨气，永远拉黑不了；只有真的连骂狠话（滚、闭嘴、去死这种）连着来，才会走到拉黑。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
