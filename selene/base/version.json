@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "notes": "称呼全局跟随设置（含系统提示）；睡觉页改为整屏休息界面，可换背景、就地聊天。",
+  "versionCode": 17,
+  "versionName": "1.0.16",
+  "notes": "修掉更新或重启后被删字卡复活的问题。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
