@@ -1,6 +1,6 @@
 {
-  "versionCode": 94,
-  "versionName": "1.39.36",
-  "notes": "冲着闪退去的：相册里每张照片的整张原图以前都存在存档里，攒几百张启动时要一次性解析几百兆，手机直接杀掉 App。现在原图挪到单独的地方，存档里只放缩略图，启动 9 秒后自动一张张搬完，看着没区别。另外整包读不出来时不再拿新数据盖掉旧数据，相册还留得住。",
+  "versionCode": 95,
+  "versionName": "1.39.37",
+  "notes": "加了「书」：底部直接进，导入本地 .txt / .epub，自动分章、书架、阅读进度、字号和三档底色，读到某段长按可以「发给他」。书只存在这台手机上，不上传、不联网，也不占存档体积。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
