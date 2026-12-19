@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "notes": "拉黑判定放宽：赌气、撒娇的话不再累积怨气。",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "notes": "本地歌曲只收 mp3。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
