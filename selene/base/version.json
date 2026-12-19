@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "notes": "可与其他 App 同时出声，后台继续播放。",
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "notes": "新增一起玩：五子棋（按人设下，会让人）和消消乐。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
