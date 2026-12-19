@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "notes": "修导入字卡覆盖问题，改为合并去重。",
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "notes": "拉黑后 TA 仍会发来哄你的消息，带红色感叹号。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
