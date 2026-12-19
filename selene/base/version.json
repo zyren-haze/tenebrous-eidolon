@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "notes": "修好了两件一直反复的事：①改最长等待后重启回旧数字；②导入新字卡后重启又冒出旧卡。升级后请重新导入一次卡库。",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "notes": "新增「陪伴」页（日常、番茄钟、睡觉、白噪音）、拼卡功能，称呼统一为她。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
