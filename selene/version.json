@@ -1,6 +1,6 @@
 {
-  "versionCode": 81,
-  "versionName": "1.39.24",
-  "notes": "修「导入字卡」点了没反应 / 导不进：文件选择器改成自己造，手机上 .json 不再被置灰；导入也认备份文件和一行一句的纯文本。",
+  "versionCode": 82,
+  "versionName": "1.39.25",
+  "notes": "表情包恢复多选（上一版我改文件选择器时把多选弄没了，对不起）；新增「设置 → 运行记录」，闪退后点开截图给我就能定位。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
