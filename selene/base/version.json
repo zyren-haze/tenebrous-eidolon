@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "notes": "新增一起玩：五子棋（按人设下，会让人）和消消乐。",
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "notes": "修主动行为报错；自动开启的省内存模式会自行恢复。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
