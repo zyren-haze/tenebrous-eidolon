@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "1.39.29",
-  "notes": "治卡顿：输入框拆成独立组件，以前每敲一个字整个聊天页都要重绘一遍，消息一多打字就卡死；聊天页首屏消息从 60 条降到 40 条，往上滑还是能看全部。",
+  "versionCode": 87,
+  "versionName": "1.39.30",
+  "notes": "称呼这次是真的全局了：连「她撤回了一条消息」这类系统提示、按钮、输入框提示都跟着设置变，切回她也会还原。睡觉页重做：整屏休息界面，能换背景、能就地跟她说话、能随时退出去用别的页面。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
