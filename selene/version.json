@@ -1,9 +1,9 @@
 {
-  "versionCode": 108,
-  "versionName": "1.39.50",
-  "versionCodeBase": 36,
-  "versionNameBase": "1.0.35",
-  "notes": "语音说话总打不开麦克风这个问题这次彻底解决了：网页拿不到麦克风的时候，会直接叫手机自己的录音来录，录完还是同一个语音气泡。另外 vivo 那台界面缩成一小块的问题也一起修了。",
+  "versionCode": 109,
+  "versionName": "1.39.51",
+  "versionCodeBase": 37,
+  "versionNameBase": "1.0.36",
+  "notes": "麦克风这次会先跟系统确认权限，没给就先弹授权框、给你明确提示，不再糊里糊涂报一句「被占用」。语音改走手机自己的录音机，网页那条不通也能录。vivo 界面缩成一小块的问题一起修好了。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
   "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase.apk"
 }
