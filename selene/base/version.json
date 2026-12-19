@@ -1,9 +1,9 @@
 {
-  "versionCode": 109,
-  "versionName": "1.39.51",
-  "versionCodeBase": 37,
-  "versionNameBase": "1.0.36",
-  "notes": "麦克风这次会先跟系统确认权限，没给就先弹授权框、给你明确提示，不再糊里糊涂报一句「被占用」。语音改走手机自己的录音机，网页那条不通也能录。vivo 界面缩成一小块的问题一起修好了。",
+  "versionCode": 110,
+  "versionName": "1.39.52",
+  "versionCodeBase": 38,
+  "versionNameBase": "1.0.37",
+  "notes": "麦克风这一版加了两层兜底：先试手机自带录音机的四种音源，还不行就直接用最底层的音频采集录一段 WAV，绕开会失败的编码器。另外 设置 → 功能 里多了一个「麦克风自检」，点一下就知道卡在哪一步，出问题把那行字截给我。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
   "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase.apk"
 }
