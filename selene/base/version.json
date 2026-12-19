@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "notes": "修更新后名字/签名丢失。",
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "notes": "相册瘦身，降低启动内存，缓解闪退。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
