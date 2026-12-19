@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "notes": "修打字卡顿（输入框单独重绘）、聊天首屏消息减少。",
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "notes": "称呼全局跟随设置（含系统提示）；睡觉页改为整屏休息界面，可换背景、就地聊天。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
