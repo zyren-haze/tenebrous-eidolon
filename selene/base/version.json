@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "notes": "歌单支持 ✕ 删除和长按删除。",
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "notes": "可与其他 App 同时出声，后台继续播放。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
