@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "notes": "新增「书」：导入 txt/epub 离线阅读。",
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "notes": "新增「书」离线阅读；相册、表情库分批显示更顺。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
