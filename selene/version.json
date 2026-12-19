@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "1.39.25",
-  "notes": "表情包恢复多选（上一版我改文件选择器时把多选弄没了，对不起）；新增「设置 → 运行记录」，闪退后点开截图给我就能定位。",
+  "versionCode": 83,
+  "versionName": "1.39.26",
+  "notes": "修好了两件一直反复的事：①改最长等待后重启回旧数字；②导入新字卡后重启又冒出旧卡。这次是把根因堵死（旧配置备份会把旧设置和旧卡库灌回来）。升级后请重新导入一次你的字卡库，从那以后不会再复活。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
