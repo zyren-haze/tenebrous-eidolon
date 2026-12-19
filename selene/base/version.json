@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "notes": "拉黑后 TA 仍会发来哄你的消息，带红色感叹号。",
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "notes": "歌单支持 ✕ 删除和长按删除。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
