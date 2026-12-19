@@ -1,6 +1,6 @@
 {
-  "versionCode": 85,
-  "versionName": "1.39.28",
-  "notes": "称呼改成全站跟随：设置里选她/他/祂/TA，所有说明文字一起变，不再是写死的。陪伴页可以正常上下滑动了。",
+  "versionCode": 86,
+  "versionName": "1.39.29",
+  "notes": "治卡顿：输入框拆成独立组件，以前每敲一个字整个聊天页都要重绘一遍，消息一多打字就卡死；聊天页首屏消息从 60 条降到 40 条，往上滑还是能看全部。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
