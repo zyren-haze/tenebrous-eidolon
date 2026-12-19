@@ -1,6 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "1.39.30",
-  "notes": "称呼这次是真的全局了：连「她撤回了一条消息」这类系统提示、按钮、输入框提示都跟着设置变，切回她也会还原。睡觉页重做：整屏休息界面，能换背景、能就地跟她说话、能随时退出去用别的页面。",
+  "versionCode": 88,
+  "versionName": "1.39.31",
+  "notes": "修掉「更新后删掉的字卡又冒出来」：以前每次启动都会把你删过的旧卡从旧备份里补回库，现在删掉就是删掉，删分类也一并记下；只有卡库整个空了才会去备份里捞。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
