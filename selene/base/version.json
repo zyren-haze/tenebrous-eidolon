@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "notes": "新增「书」离线阅读；相册、表情库分批显示更顺。",
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "notes": "修导入字卡覆盖问题，改为合并去重。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
