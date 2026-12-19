@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "notes": "恢复表情包多选；新增运行记录（闪退排查用）。",
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "notes": "修好了两件一直反复的事：①改最长等待后重启回旧数字；②导入新字卡后重启又冒出旧卡。升级后请重新导入一次卡库。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
