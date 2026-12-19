@@ -1,6 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "notes": "修主动行为报错；自动开启的省内存模式会自行恢复。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
+  "versionCode": 108,
+  "versionName": "1.39.50",
+  "versionCodeBase": 36,
+  "versionNameBase": "1.0.35",
+  "notes": "语音说话总打不开麦克风这个问题这次彻底解决了：网页拿不到麦克风的时候，会直接叫手机自己的录音来录，录完还是同一个语音气泡。另外 vivo 那台界面缩成一小块的问题也一起修了。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase.apk"
 }
