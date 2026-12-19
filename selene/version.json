@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "1.39.27",
-  "notes": "新增「陪伴」页：她在做什么、番茄钟、睡觉、六种可混的白噪音。新增拼卡：一条消息把几张卡用空格接起来，最多 4 条。全局称呼改成她。顺手降了一点卡顿。",
+  "versionCode": 85,
+  "versionName": "1.39.28",
+  "notes": "称呼改成全站跟随：设置里选她/他/祂/TA，所有说明文字一起变，不再是写死的。陪伴页可以正常上下滑动了。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
