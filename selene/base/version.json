@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "notes": "新增「陪伴」页（日常、番茄钟、睡觉、白噪音）、拼卡功能，称呼统一为她。",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "notes": "称呼全站跟随设置（她/他/祂/TA）；陪伴页修复无法滑动。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
