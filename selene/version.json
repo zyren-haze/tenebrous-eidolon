@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "1.39.41",
-  "notes": "歌单里每一行右边补上了 ✕，点一下就能把那首歌从歌单删掉（播放中删会先停）。另外整行长按 600ms 也能删，跟相册一个手势。删之前会问一句，免得误碰。",
+  "versionCode": 101,
+  "versionName": "1.39.43",
+  "notes": "声音不抢音频焦点了：开着歌刷抖音、听别的音乐都能一起出声，谁也掐不掉谁。放歌时会挂一个「正在播放」的前台通知，切到别的 App、锁屏都不会被系统清掉，歌接着放；停了通知自己撤。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
 }
