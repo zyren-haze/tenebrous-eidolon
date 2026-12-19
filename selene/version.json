@@ -1,6 +1,9 @@
 {
-  "versionCode": 103,
-  "versionName": "1.39.45",
-  "notes": "修了运行记录里那条 runOneProactive is not defined：她「主动做事」（发朋友圈、抛问卷、约听歌、种花）那条路径少了一行引用，每次走到就报错、然后静默跳过，所以偶尔你会觉得她怎么不理你。现在这条通了。另外省内存模式以前是崩过一次就永久开着，图片一直不加载；改成自动开的会在下次正常启动后自己撤掉，手动开的照旧保留。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk"
+  "versionCode": 108,
+  "versionName": "1.39.50",
+  "versionCodeBase": 36,
+  "versionNameBase": "1.0.35",
+  "notes": "语音说话总打不开麦克风这个问题这次彻底解决了：网页拿不到麦克风的时候，会直接叫手机自己的录音来录，录完还是同一个语音气泡。另外 vivo 那台界面缩成一小块的问题也一起修了。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase.apk"
 }
