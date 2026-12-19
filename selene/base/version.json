@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "notes": "同步修复「导入字卡」选不了文件的问题。",
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "notes": "恢复表情包多选；新增运行记录（闪退排查用）。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/Selene.apk"
 }
