@@ -1,9 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "1.39.54",
-  "versionCodeBase": 40,
-  "versionNameBase": "1.0.39",
-  "notes": "上一版的原生录音其实没接上（写在了壳外面，网页根本调不到），所以自检里显示「这版没有」。这一版真的接进去了，自检里会看到「原生录音:能录」。设置面板划不动也修了。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.54.apk",
-  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.39.apk"
+  "versionCode": 40,
+  "versionName": "1.0.39",
+  "notes": "默认版自己的版本清单，不再跟个人版混用一个号，装好之后不会再反复提示更新。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.39.apk"
 }
