@@ -1,9 +1,9 @@
 {
-  "versionCode": 110,
-  "versionName": "1.39.52",
-  "versionCodeBase": 38,
-  "versionNameBase": "1.0.37",
-  "notes": "麦克风这一版加了两层兜底：先试手机自带录音机的四种音源，还不行就直接用最底层的音频采集录一段 WAV，绕开会失败的编码器。另外 设置 → 功能 里多了一个「麦克风自检」，点一下就知道卡在哪一步，出问题把那行字截给我。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock.apk",
-  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase.apk"
+  "versionCode": 111,
+  "versionName": "1.39.53",
+  "versionCodeBase": 39,
+  "versionNameBase": "1.0.38",
+  "notes": "这次最要紧的是更新包本身：以前下载地址一直不变，手机上会拿到旧的缓存包，装完还是老版本、弹窗反复出现，现在每个版本换成各自的下载地址，不会再吃到旧的。另外名字被重置的问题也修了——退出后名字没了会从备份里读回来。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.53.apk",
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.38.apk"
 }
