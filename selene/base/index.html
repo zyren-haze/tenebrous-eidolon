@@ -1,6 +1,34 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
+<script>
+/* 默认版独立的存储命名空间：个人版（selene/）里改的西语字卡、聊天记录、设置
+   一律不许串到这里来。删掉这一段就恢复共用。 */
+(function () {
+  try {
+    var P = 'selenebase:';
+    var LS = window.localStorage;
+    var g = LS.getItem, s = LS.setItem, r = LS.removeItem, c = LS.clear;
+    LS.getItem = function (k) { return g.call(LS, P + k) };
+    LS.setItem = function (k, v) { return s.call(LS, P + k, v) };
+    LS.removeItem = function (k) { return r.call(LS, P + k) };
+    LS.clear = function () {
+      var del = [];
+      for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && k.indexOf(P) === 0) del.push(k) }
+      for (var j = 0; j < del.length; j++) r.call(LS, del[j]);
+    };
+  } catch (e) {}
+  try {
+    var DB = window.indexedDB;
+    if (DB) {
+      var op = DB.open, dl = DB.deleteDatabase;
+      DB.open = function (n, v) { return op.call(DB, 'selenebase-' + n, v) };
+      DB.deleteDatabase = function (n) { return dl.call(DB, 'selenebase-' + n) };
+    }
+  } catch (e) {}
+})();
+</script>
+
     <meta charset="UTF-8" />
     <meta
       name="viewport"
