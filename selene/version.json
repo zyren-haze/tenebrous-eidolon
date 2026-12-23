@@ -1,9 +1,9 @@
 {
-  "versionCode": 112,
-  "versionName": "1.39.54",
-  "versionCodeBase": 40,
-  "versionNameBase": "1.0.39",
-  "notes": "上一版的原生录音其实没接上（写在壳外面，网页根本调不到），这一版真的接进去了。设置面板划不动也修了。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.54.apk",
-  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.39.apk"
+  "versionCode": 113,
+  "versionName": "1.39.55",
+  "versionCodeBase": 41,
+  "versionNameBase": "1.0.40",
+  "notes": "备份改成分块写 zip，几百 MB 也能备份；查岗的报错修了；音调默认不再压低。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.55.apk",
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.40.apk"
 }
