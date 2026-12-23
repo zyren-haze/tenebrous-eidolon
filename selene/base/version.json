@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.39",
-  "notes": "默认版自己的版本清单，不再跟个人版混用一个号，装好之后不会再反复提示更新。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.39.apk"
+  "versionCode": 41,
+  "versionName": "1.0.40",
+  "notes": "备份改成分块写 zip，几百 MB 的相册视频也能备份了；顺带修了查岗点不动的报错。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.40.apk"
 }
