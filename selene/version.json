@@ -1,9 +1,9 @@
 {
-  "versionCode": 113,
-  "versionName": "1.39.55",
+  "versionCode": 114,
+  "versionName": "1.39.56",
   "versionCodeBase": 41,
   "versionNameBase": "1.0.40",
-  "notes": "备份改成分块写 zip，几百 MB 也能备份；查岗的报错修了；音调默认不再压低。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.55.apk",
+  "notes": "问卷带中文译文了；锁机、报备、主动消息的次数和间隔全部放开，纯随机；备份还是分块 zip。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.56.apk",
   "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.40.apk"
 }
