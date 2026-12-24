@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.40",
-  "notes": "备份改成分块写 zip，几百 MB 的相册视频也能备份了；顺带修了查岗点不动的报错。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.40.apk"
+  "versionCode": 42,
+  "versionName": "1.0.41",
+  "notes": "语音不再压低音高；锁机不再只在你打开名单里的应用时才有机会，平时用手机也可能被锁。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.41.apk"
 }
