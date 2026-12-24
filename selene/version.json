@@ -1,9 +1,9 @@
 {
   "versionCode": 115,
   "versionName": "1.39.57",
-  "versionCodeBase": 41,
-  "versionNameBase": "1.0.40",
-  "notes": "拍照报备更稳了：相机等不到图会超时更久、失败自动转相册，权限被关会直接跳到设置；顺手修了头像掉成首字、看旧消息时被新消息拽到底。",
+  "versionCodeBase": 42,
+  "versionNameBase": "1.0.41",
+  "notes": "默认版 1.0.41：语音不再压低音高（原来默认 pitch -2、语速 0.94，听起来降调）；锁机不再只在你打开指定应用时才有机会，平时用手机也可能被锁；看旧消息时新消息不再把你拽到底。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.57.apk",
-  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.40.apk"
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.41.apk"
 }
