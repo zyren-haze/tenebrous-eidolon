@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.41",
-  "notes": "语音不再压低音高；锁机不再只在你打开名单里的应用时才有机会，平时用手机也可能被锁。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.41.apk"
+  "versionCode": 43,
+  "versionName": "1.0.42",
+  "notes": "报备/查岗浮层加了「✕ 关掉」和返回键，键盘弹起也能退出；拍照修好了被系统回收后丢图、只拍到缩略图、没相机应用这几种情况。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.42.apk"
 }
