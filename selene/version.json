@@ -1,9 +1,9 @@
 {
   "versionCode": 115,
   "versionName": "1.39.57",
-  "versionCodeBase": 42,
-  "versionNameBase": "1.0.41",
-  "notes": "默认版 1.0.41：语音不再压低音高（原来默认 pitch -2、语速 0.94，听起来降调）；锁机不再只在你打开指定应用时才有机会，平时用手机也可能被锁；看旧消息时新消息不再把你拽到底。",
+  "versionCodeBase": 43,
+  "versionNameBase": "1.0.42",
+  "notes": "默认版 1.0.42：报备/查岗浮层可以关掉了（右上角「✕ 关掉」、返回键、点空白都能退）；拍照修好了被系统回收后丢图、只拿到缩略图、机型没相机应用这几种情况。",
   "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.57.apk",
-  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.41.apk"
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.42.apk"
 }
