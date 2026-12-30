@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.42",
-  "notes": "报备/查岗浮层加了「✕ 关掉」和返回键，键盘弹起也能退出；拍照修好了被系统回收后丢图、只拍到缩略图、没相机应用这几种情况。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.42.apk"
+  "versionCode": 44,
+  "versionName": "1.0.43",
+  "notes": "报备照片改存应用私有目录的文件，不再塞进系统设置存储（那里写大图会静默失败，表现就是拍完没照片）；老数据启动时自动搬过去。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.43.apk"
 }
