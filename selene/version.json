@@ -1,9 +1,9 @@
 {
-  "versionCode": 115,
-  "versionName": "1.39.57",
-  "versionCodeBase": 43,
-  "versionNameBase": "1.0.42",
-  "notes": "默认版 1.0.42：报备/查岗浮层可以关掉了（右上角「✕ 关掉」、返回键、点空白都能退）；拍照修好了被系统回收后丢图、只拿到缩略图、机型没相机应用这几种情况。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.57.apk",
-  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.42.apk"
+  "versionCode": 116,
+  "versionName": "1.39.58",
+  "versionCodeBase": 44,
+  "versionNameBase": "1.0.43",
+  "notes": "报备照片改存应用私有目录的文件，不再塞进系统设置存储（写大图会静默失败，表现就是拍完没照片）；老数据启动时自动搬过去。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneLock-1.39.58.apk",
+  "apkBase": "https://zyren-haze.github.io/tenebrous-eidolon/selene/SeleneBase-1.0.43.apk"
 }
