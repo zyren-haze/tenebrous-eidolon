@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.43",
-  "notes": "报备照片改存应用私有目录的文件，不再塞进系统设置存储（那里写大图会静默失败，表现就是拍完没照片）；老数据启动时自动搬过去。",
-  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.43.apk"
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "notes": "报备照片改存私有目录（不再塞系统设置存储，写大图会静默失败）；安卓端加固：老版本那份被照片撑爆的存储文件超过 3MB 直接丢弃、渲染进程连续被杀两次后自动打开省内存模式，修 Android 15 机型启动后闪退。",
+  "apk": "https://zyren-haze.github.io/tenebrous-eidolon/selene/base/SeleneBase-1.0.44.apk"
 }
